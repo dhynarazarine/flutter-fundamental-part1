@@ -13,7 +13,7 @@ Langkah-langkah:
 3. Setelah proses selesai akan muncul pesan *“Your Flutter Project is ready!”*.
 
 **📸 Hasil Akhir:**  
-<img src="images/P1.png" width="400"/>  
+<img src="assets/P1.png" width="400"/>  
 *(Atau gunakan GIF untuk menampilkan proses pembuatan project)*
 
 ---
@@ -24,7 +24,7 @@ Langkah-langkah:
 - Ikuti panduan dari [Codelab Connect Device](https://developer.android.com/codelabs/basic-android-kotlin-compose-connect-device?hl=id#0).
 
 **📸 Hasil Akhir:**  
-<img src="images/P2.png" width="400"/>
+<img src="assets/P2.png" width="400"/>
 
 ---
 
@@ -37,7 +37,7 @@ Langkah-langkah utama:
 5. Simpan hasil tangkapan layar (`01.png`) ke folder `images`, lalu tampilkan di `README.md`.
 
 **📸 Hasil Akhir:**  
-<img src="images/P3.png" width="400"/>    
+<img src="assets/P3.png" width="400"/>    
 *(Side-by-side hasil repository dan tampilan aplikasi)*
 
 ---
@@ -46,39 +46,35 @@ Langkah-langkah utama:
 
 ### 🔹 Text Widget
 Buat file `text_widget.dart` di dalam folder `lib/basic_widgets`, lalu import ke `main.dart`.  
-**📸 Hasil Akhir:**  
 
 ---
 
 ### 🖼️ Image Widget
 Buat file `image_widget.dart`, atur asset di `pubspec.yaml`, tambahkan file logo di folder `assets`.  
 **📸 Hasil Akhir:**  
-
+<img src="assets/P4.png" width="400"/>    
+*(Side-by-side hasil repository dan tampilan aplikasi)*
 ---
 
 ## 🎨 Praktikum 5: Widget Material Design dan iOS Cupertino
 
 ### 1️⃣ Cupertino Button dan Loading Bar
 Buat file `loading_cupertino.dart`, gunakan *StatelessWidget* dari *material* dan *cupertino*.  
-**📸 Hasil Akhir:**  
 
 ---
 
 ### 2️⃣ Floating Action Button (FAB)
 Buat file `fab_widget.dart`, tampilkan *FloatingActionButton* dengan aksi klik sederhana.  
-**📸 Hasil Akhir:**  
 
 ---
 
 ### 3️⃣ Scaffold Widget
 Gunakan `Scaffold` untuk mengatur tata letak Material Design.  
-**📸 Hasil Akhir:**  
 
 ---
 
 ### 4️⃣ Dialog Widget
 Implementasikan *AlertDialog* dan *SimpleDialog* pada `main.dart`.  
-**📸 Hasil Akhir:**  
 
 
 ---
@@ -86,7 +82,7 @@ Implementasikan *AlertDialog* dan *SimpleDialog* pada `main.dart`.
 ### 5️⃣ Input dan Selection Widget
 Gunakan widget seperti `Checkbox`, `Radio`, `Slider`, `Switch`, dan `TextField`.  
 **📸 Hasil Akhir:**  
-<img src="images/P5_1.png" width="400"/>
+<img src="assets/P5_1.png" width="400"/>
 
 
 ---
@@ -94,8 +90,8 @@ Gunakan widget seperti `Checkbox`, `Radio`, `Slider`, `Switch`, dan `TextField`.
 ### 6️⃣ Date and Time Pickers
 Gunakan *DatePicker* dan *TimePicker* untuk memilih tanggal dan waktu.  
 **📸 Hasil Akhir:**  
-<img src="images/P5_2.png" width="400"/>
-<img src="images/P5_2.1.png" width="400"/>
+<img src="assets/P5_2.png" width="400"/>
+<img src="assets/P5_2.1.png" width="400"/>
 
 ---
 
